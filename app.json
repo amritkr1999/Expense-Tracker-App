@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "PayCycle",
+    "slug": "paycycle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "paycycle",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.paycycle.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Protect your financial ledger and paycheck data with Face ID."
+      }
+    },
+    "android": {
+      "package": "com.paycycle.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F17"
+      },
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-local-authentication",
+      "expo-notifications",
+      "./plugins/withAndroidNotificationListener"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
